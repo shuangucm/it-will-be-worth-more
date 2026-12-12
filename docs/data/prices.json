@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-11T11:39:34+00:00",
+  "updated_at": "2026-12-12T11:54:48+00:00",
   "tickers": {
     "QQQ": {
       "source": "yahoo",
-      "last_date": "2026-12-10",
-      "last_close": 632.6,
-      "start_date": "2026-06-10",
-      "start_close": 692.2072,
+      "last_date": "2026-12-11",
+      "last_close": 640.57,
+      "start_date": "2026-06-11",
+      "start_close": 715.5871,
       "period_months": 6,
-      "period_return": -0.086112,
-      "avg_monthly_return": -0.014896,
-      "annualized_return": -0.1645,
+      "period_return": -0.104833,
+      "avg_monthly_return": -0.018288,
+      "annualized_return": -0.198312,
       "long_term_start_date": "2021-12-13",
       "long_term_years": 4.99,
-      "long_term_annualized_return": 0.107097,
+      "long_term_annualized_return": 0.109814,
       "history": [
         [
           "2026-06-16",
@@ -116,24 +116,24 @@
           644.16
         ],
         [
-          "2026-12-10",
-          632.6
+          "2026-12-11",
+          640.57
         ]
       ]
     },
     "VOO": {
       "source": "yahoo",
-      "last_date": "2026-12-10",
-      "last_close": 646.73,
-      "start_date": "2026-06-10",
-      "start_close": 663.4073,
+      "last_date": "2026-12-11",
+      "last_close": 648.43,
+      "start_date": "2026-06-11",
+      "start_close": 674.5262,
       "period_months": 6,
-      "period_return": -0.025139,
-      "avg_monthly_return": -0.004234,
-      "annualized_return": -0.049547,
+      "period_return": -0.038688,
+      "avg_monthly_return": -0.006554,
+      "annualized_return": -0.07573,
       "long_term_start_date": "2021-12-13",
       "long_term_years": 4.99,
-      "long_term_annualized_return": 0.10108,
+      "long_term_annualized_return": 0.101601,
       "history": [
         [
           "2026-06-16",
@@ -236,8 +236,8 @@
           662.89
         ],
         [
-          "2026-12-10",
-          646.73
+          "2026-12-11",
+          648.43
         ]
       ]
     }
